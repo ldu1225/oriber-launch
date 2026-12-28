@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ldu1225/oriber-launch",
+  "description": "Local pre-launch check: leaked API keys, committed .env, open Firebase rules, privacy policy.",
+  "repository": {
+    "url": "https://github.com/ldu1225/oriber-launch",
+    "source": "github",
+    "id": "1515285705"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "oriber-launch",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "title": "Oriber Launch Check",
+  "websiteUrl": "https://oriber.co.kr"
+}
