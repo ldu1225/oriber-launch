@@ -27,17 +27,17 @@ AI 코딩 도구(Claude Code · Cursor · GitHub Copilot · Antigravity · Winds
 MCP만 쓰려면:
 
 ```
-claude mcp add oriber-launch -- npx -y github:ldu1225/oriber-launch
+claude mcp add oriber-launch -- npx -y oriber-launch
 ```
 
 ### Cursor
 
-[Cursor에 설치하기](cursor://anysphere.cursor-deeplink/mcp/install?name=oriber-launch&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImdpdGh1YjpsZHUxMjI1L29yaWJlci1sYXVuY2giXX0=) — 또는 `~/.cursor/mcp.json`에:
+[Cursor에 설치하기](cursor://anysphere.cursor-deeplink/mcp/install?name=oriber-launch&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIm9yaWJlci1sYXVuY2giXX0=) — 또는 `~/.cursor/mcp.json`에:
 
 ```json
 {
   "mcpServers": {
-    "oriber-launch": { "command": "npx", "args": ["-y", "github:ldu1225/oriber-launch"] }
+    "oriber-launch": { "command": "npx", "args": ["-y", "oriber-launch"] }
   }
 }
 ```
@@ -45,7 +45,7 @@ claude mcp add oriber-launch -- npx -y github:ldu1225/oriber-launch
 ### GitHub Copilot (VS Code)
 
 ```
-code --add-mcp '{"name":"oriber-launch","command":"npx","args":["-y","github:ldu1225/oriber-launch"]}'
+code --add-mcp '{"name":"oriber-launch","command":"npx","args":["-y","oriber-launch"]}'
 ```
 
 또는 프로젝트의 `.vscode/mcp.json`에:
@@ -53,7 +53,7 @@ code --add-mcp '{"name":"oriber-launch","command":"npx","args":["-y","github:ldu
 ```json
 {
   "servers": {
-    "oriber-launch": { "type": "stdio", "command": "npx", "args": ["-y", "github:ldu1225/oriber-launch"] }
+    "oriber-launch": { "type": "stdio", "command": "npx", "args": ["-y", "oriber-launch"] }
   }
 }
 ```
@@ -67,7 +67,7 @@ Copilot 채팅을 **Agent 모드**로 두면 도구가 보여요.
 ```json
 {
   "mcpServers": {
-    "oriber-launch": { "command": "npx", "args": ["-y", "github:ldu1225/oriber-launch"] }
+    "oriber-launch": { "command": "npx", "args": ["-y", "oriber-launch"] }
   }
 }
 ```
@@ -75,7 +75,7 @@ Copilot 채팅을 **Agent 모드**로 두면 도구가 보여요.
 ### Windsurf · Codex · Gemini CLI
 
 - Windsurf: `~/.codeium/windsurf/mcp_config.json`에 위 Cursor와 같은 내용
-- Codex CLI: `codex mcp add oriber-launch -- npx -y github:ldu1225/oriber-launch`
+- Codex CLI: `codex mcp add oriber-launch -- npx -y oriber-launch`
 - Gemini CLI: `~/.gemini/settings.json`의 `mcpServers`에 위와 같은 내용
 
 ## 이렇게 말하면 돼요
@@ -101,7 +101,7 @@ Copilot 채팅을 **Agent 모드**로 두면 도구가 보여요.
 
 When you want first users, it builds a prefilled registration link for [Oriber](https://oriber.co.kr), a Korean platform where real people try new apps and leave feedback (free to list). It never registers on your behalf.
 
-Install with `npx -y github:ldu1225/oriber-launch` as a stdio MCP server in any client (see above).
+Install with `npx -y oriber-launch` as a stdio MCP server in any client (see above).
 
 ## License
 

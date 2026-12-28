@@ -3,13 +3,38 @@
   "version": "0.1.0",
   "description": "출시 전 점검 + 첫 유저 모으기 — AI 코딩 도구(Claude Code·Cursor·Copilot·Antigravity)용 로컬 MCP 서버. Pre-launch check (leaked keys, open Firebase rules, privacy policy) that runs fully on your machine.",
   "type": "module",
-  "bin": { "oriber-launch": "index.mjs" },
-  "files": ["index.mjs", "skills", ".claude-plugin", ".mcp.json", "README.md", "LICENSE"],
-  "scripts": { "test": "node test.mjs" },
-  "engines": { "node": ">=18" },
-  "keywords": ["mcp", "mcp-server", "launch", "security", "beta-testers", "korea", "oriber", "vibe-coding"],
+  "bin": {
+    "oriber-launch": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "skills",
+    ".claude-plugin",
+    ".mcp.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "launch",
+    "security",
+    "beta-testers",
+    "korea",
+    "oriber",
+    "vibe-coding"
+  ],
   "homepage": "https://oriber.co.kr",
-  "repository": { "type": "git", "url": "git+https://github.com/ldu1225/oriber-launch.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ldu1225/oriber-launch.git"
+  },
   "mcpName": "io.github.ldu1225/oriber-launch",
   "license": "MIT"
 }
