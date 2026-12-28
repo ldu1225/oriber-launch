@@ -78,6 +78,12 @@ Copilot 채팅을 **Agent 모드**로 두면 도구가 보여요.
 - Codex CLI: `codex mcp add oriber-launch -- npx -y oriber-launch`
 - Gemini CLI: `~/.gemini/settings.json`의 `mcpServers`에 위와 같은 내용
 
+## Glama
+
+[![oriber-launch MCP server](https://glama.ai/mcp/servers/ldu1225/oriber-launch/badges/score.svg)](https://glama.ai/mcp/servers/ldu1225/oriber-launch)
+
+[Glama 등록 페이지](https://glama.ai/mcp/servers/ldu1225/oriber-launch)에서 도구 목록과 품질 점수를 보고, [MCP Inspector](https://glama.ai/mcp/inspector)로 설치 전에 바로 써볼 수 있어요.
+
 ## 이렇게 말하면 돼요
 
 - "출시 전에 점검해 줘"
