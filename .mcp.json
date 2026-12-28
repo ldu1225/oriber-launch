@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "oriber-launch": { "command": "npx", "args": ["-y", "github:ldu1225/oriber-launch"] }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "oriber",
+  "owner": {
+    "name": "Oriber",
+    "url": "https://oriber.co.kr"
+  },
+  "metadata": {
+    "description": "Oriber — 출시 전 점검과 첫 유저 모으기"
+  },
+  "plugins": [
+    {
+      "name": "oriber-launch",
+      "source": "./",
+      "description": "출시 전 점검과 첫 유저 모으기 (로컬 MCP + 스킬)"
+    }
+  ]
+}

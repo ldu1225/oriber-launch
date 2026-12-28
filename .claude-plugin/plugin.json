@@ -1,0 +1,8 @@
+{
+  "name": "oriber-launch",
+  "version": "0.1.0",
+  "description": "출시 전 점검(새는 키·열린 DB·개인정보 처리방침)과 첫 유저 모으기. 점검은 내 컴퓨터 안에서만.",
+  "author": { "name": "Oriber", "url": "https://oriber.co.kr" },
+  "homepage": "https://github.com/ldu1225/oriber-launch",
+  "license": "MIT"
+}
