@@ -15,6 +15,8 @@ AI 코딩 도구(Claude Code · Cursor · GitHub Copilot · Antigravity · Winds
 
 ## 설치
 
+한국어 설치 안내(복사 버튼): https://oriber.co.kr/check#ai
+
 필요한 것: Node.js 18 이상, git
 
 ### Claude Code
